@@ -21,3 +21,10 @@ If unauthenticated, one can access Confluence's landing page and retrieve versio
 #### Reconnaissance &mdash; AWS platform detection
 
 Jiraffe uses `gethostbyaddr()` to get the host name corresponding to target's IP address and then utilizes pattern searching to detect AWS.
+
+##### Supported URL Paths
+```
+Root Path: /latest/meta-data/{hostname,public-ipv4,...}
+User Data : /latest/user-data
+AWS Credentials : /latest/meta-data/iam/security-credentials/
+```
