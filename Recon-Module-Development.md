@@ -1,6 +1,3 @@
-
-# Recon Module Development
-
 ## Purpose of recon modules
 
 Recon modules are **non-exploit checks** designed to identify:
